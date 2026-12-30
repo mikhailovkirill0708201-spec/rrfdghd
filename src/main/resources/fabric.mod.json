@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "neutralfighters",
+  "version": "${version}",
+  "name": "Neutral Fighters",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.neutralfighters.NeutralFighters"],
+    "client": ["com.neutralfighters.client.NeutralFightersClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

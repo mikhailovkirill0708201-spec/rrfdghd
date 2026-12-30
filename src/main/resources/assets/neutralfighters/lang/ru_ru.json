@@ -1,0 +1,8 @@
+{
+  "item.neutralfighters.neutral_fighter_spawn_egg": "Нейтральный боец (яйцо)",
+  "item.neutralfighters.elite_fighter_spawn_egg": "Элитный боец (яйцо)",
+  "item.neutralfighters.command_wand": "Жезл натравливания",
+  "itemGroup.neutralfighters.fighters": "Бойцы",
+  "entity.neutralfighters.neutral_fighter": "Нейтральный боец",
+  "entity.neutralfighters.elite_fighter": "Элитный боец"
+}

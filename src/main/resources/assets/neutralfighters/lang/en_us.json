@@ -1,0 +1,8 @@
+{
+  "item.neutralfighters.neutral_fighter_spawn_egg": "Neutral Fighter Spawn Egg",
+  "item.neutralfighters.elite_fighter_spawn_egg": "Elite Fighter Spawn Egg",
+  "item.neutralfighters.command_wand": "Command Wand",
+  "itemGroup.neutralfighters.fighters": "Fighters",
+  "entity.neutralfighters.neutral_fighter": "Neutral Fighter",
+  "entity.neutralfighters.elite_fighter": "Elite Fighter"
+}
